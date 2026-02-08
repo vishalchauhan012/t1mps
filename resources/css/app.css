@@ -1,0 +1,7 @@
+@media print {
+
+}
+@page {
+    size: letter;
+    /*size: 8.5in 11in;*/
+}
